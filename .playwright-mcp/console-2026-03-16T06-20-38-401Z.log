@@ -1,0 +1,8 @@
+[   18610ms] Error: Could not resolve "@langchain/core/messages" imported by "@langchain/langgraph-sdk". Is it installed?
+    at http://localhost:8000/node_modules/.vite/deps/@langchain_langgraph-sdk_react.js?v=e55cee16:17:7
+[   72330ms] Error: Could not resolve "@langchain/core/messages" imported by "@langchain/langgraph-sdk". Is it installed?
+    at http://localhost:8000/node_modules/.vite/deps/@langchain_langgraph-sdk_react.js?v=e55cee16:17:7
+[  128720ms] Error: Could not resolve "@langchain/core/messages" imported by "@langchain/langgraph-sdk". Is it installed?
+    at http://localhost:8000/node_modules/.vite/deps/@langchain_langgraph-sdk_react.js?v=e55cee16:17:7
+[  353500ms] Error: Could not resolve "@langchain/core/messages" imported by "@langchain/langgraph-sdk". Is it installed?
+    at http://localhost:8000/node_modules/.vite/deps/@langchain_langgraph-sdk_react.js?v=e55cee16:17:7
